@@ -1,0 +1,91 @@
+request,category
+"My laptop screen freezes every time I open a spreadsheet with macros.",Technology
+"The desktop application crashes immediately after the splash screen disappears.",Technology
+"My computer fan is running at full speed and the system feels extremely sluggish.",Technology
+"The external monitor is not being detected through the USB-C docking station.",Technology
+"Audio keeps cutting out during video calls even though my headset is plugged in firmly.",Technology
+"My workstation restarts randomly without showing any warning or error message.",Technology
+"The software update stuck at 74 percent for over three hours and now the program will not launch.",Technology
+"My wireless mouse cursor lags and jumps across the screen intermittently.",Technology
+"The printer queue is jammed and documents refuse to clear even after restarting the spooler.",Technology
+"My browser consumes almost all available memory when I have more than three tabs open.",Technology
+"The keyboard backlight stopped working and several function keys are unresponsive.",Technology
+"Files take nearly ten minutes to transfer from my internal drive to an external solid-state drive.",Technology
+"The webcam displays a black screen in every conferencing app I try to use.",Technology
+"My tablet takes over four hours to charge and loses battery power within thirty minutes.",Technology
+"The operating system displays a blue screen error whenever I wake the computer from sleep.",Technology
+"Wi-Fi drops every fifteen minutes on my laptop while other devices on the network stay connected.",Technology
+"The microphone volume is barely audible even when set to the maximum level in system settings.",Technology
+"Applications take several minutes to open after I boot up my workstation in the morning.",Technology
+"My secondary display flickers continuously whenever I scroll through long documents.",Technology
+"The touch screen on my two-in-one laptop no longer registers finger taps or gestures.",Technology
+"The video editing program freezes whenever I try to export a file in high definition.",Technology
+"My computer fails to recognize any USB flash drives inserted into the front ports.",Technology
+"System notifications are delayed by several hours and appear all at once in a batch.",Technology
+"The laptop battery swells slightly and the trackpad is becoming difficult to click.",Technology
+"Bluetooth headphones disconnect automatically whenever I move more than two feet from the tower.",Technology
+"The spreadsheet software shuts down unexpectedly when sorting columns with over a thousand rows.",Technology
+"My cursor disappears completely whenever I switch between full-screen applications.",Technology
+"The scanner produces blank pages even though the document feeder pulls the paper through properly.",Technology
+"Hard drive usage stays pinned at 100 percent even when no programs are actively running.",Technology
+"The graphics driver crashes and recovers repeatedly while I am viewing presentation slides.",Technology
+"I was charged twice for my monthly subscription on the same statement date.",Billing
+"Please send an itemized invoice for our annual renewal so I can submit it to accounting.",Billing
+"I canceled my plan two weeks ago, yet a renewal charge appeared on my card today.",Billing
+"How do I request a refund for an add-on feature I purchased by mistake yesterday?",Billing
+"The tax rate applied to my latest receipt does not match our organization's tax-exempt status.",Billing
+"My credit card was declined during automatic renewal, and I need to update my payment method.",Billing
+"Why did my monthly bill increase by twenty dollars without any prior notice of a price change?",Billing
+"I downgraded from the enterprise tier to the basic plan, but I was still billed the higher rate.",Billing
+"Can you issue a partial refund for the unused days remaining in my current billing cycle?",Billing
+"The invoice PDF link in my confirmation email leads to an empty page.",Billing
+"We need to change the billing contact address listed on our company's past three invoices.",Billing
+"I applied a promotional discount code at checkout, but the full price was charged to my account.",Billing
+"My bank shows a pending authorization hold that has not cleared after seven business days.",Billing
+"How can I switch our payment schedule from monthly installments to a single annual invoice?",Billing
+"I received a receipt for a seat upgrade that no one on our team authorized.",Billing
+"Please refund the duplicate setup fee listed on invoice number 4092.",Billing
+"Our finance department needs a copy of your W-9 form before processing our latest invoice.",Billing
+"The currency on my bill switched from US dollars to euros unexpectedly this month.",Billing
+"I paid my overdue balance yesterday, but the system still shows an unpaid past-due notice.",Billing
+"Can you split our annual subscription cost across two different corporate credit cards?",Billing
+"I see an unfamiliar micro-charge from your service on my bank statement.",Billing
+"The refund you processed last week has not appeared in my checking account yet.",Billing
+"Why was I billed for five user seats when only three active licenses are assigned?",Billing
+"I need a consolidated receipt showing all payments made during the previous fiscal year.",Billing
+"My free trial ended early and billed me three days before the scheduled expiration date.",Billing
+"How do I remove an expired debit card from my stored payment methods?",Billing
+"The late fee on our recent statement should be waived because our ACH transfer was delayed by a holiday.",Billing
+"I accidentally purchased two annual licenses instead of one and need a refund for the extra seat.",Billing
+"Can you regenerate last month's invoice to include our internal purchase order number?",Billing
+"My subscription renewed automatically even though I turned off auto-renew in my preferences.",Billing
+"I forgot my password and the reset link never arrives in my inbox.",Account Access
+"My account has been locked after too many failed sign-in attempts.",Account Access
+"I lost access to my authenticator app and cannot generate a two-factor verification code.",Account Access
+"The single sign-on portal returns an invalid token error when I try to log in.",Account Access
+"I changed my phone number and can no longer receive SMS verification codes to sign in.",Account Access
+"My temporary password expired before I had a chance to log in and set a new one.",Account Access
+"The sign-in page refreshes endlessly without logging me into my dashboard.",Account Access
+"I need to recover an old account tied to a work email address I no longer have access to.",Account Access
+"Every time I enter my correct credentials, the system says my username is unrecognized.",Account Access
+"My backup recovery codes are not working when I try to bypass two-step verification.",Account Access
+"I keep getting signed out of my account every few minutes while actively working.",Account Access
+"How do I update my primary login email address when I cannot get past the security prompt?",Account Access
+"The password reset form says my new password does not meet requirements even though it follows every rule.",Account Access
+"I am locked out of the admin console because the previous administrator left without transferring access.",Account Access
+"Two-factor authentication keeps asking for a hardware security key that I never registered.",Account Access
+"My account was suspended for suspicious activity and I need to verify my identity to unlock it.",Account Access
+"I accidentally deleted my account yesterday and want to know if my profile can be restored.",Account Access
+"The magic sign-in link sent to my email says it has already been used.",Account Access
+"I cannot accept my team workspace invitation because the login screen rejects my credentials.",Account Access
+"My biometric fingerprint login stopped working and the fallback password option is grayed out.",Account Access
+"I registered using social login, and now I need to set a standalone password to sign in.",Account Access
+"The security questions on my account recovery page are ones I never set up.",Account Access
+"I get an access denied message immediately after entering my two-factor authentication code.",Account Access
+"How do I regain access to my account if both my primary and recovery email addresses are inactive?",Account Access
+"The verification email takes over an hour to arrive, by which time the code has expired.",Account Access
+"My username was changed without my permission and now I cannot sign into my profile.",Account Access
+"I am stuck in a verification loop that asks me to confirm my identity over and over.",Account Access
+"The CAPTCHA challenge on the login screen fails to load, preventing me from signing in.",Account Access
+"I need to disable multi-factor authentication temporarily so I can log in from a new device.",Account Access
+"My profile shows as deactivated when I try to sign in with my usual credentials.",Account Access
